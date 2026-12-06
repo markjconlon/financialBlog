@@ -8,7 +8,7 @@ description: A review of the stock market and my portfolio moves - Month 27
 toc: true
 ---
 
-So I know I called October spooky season but boy was I wrong especially taking the last couple weeks into consideration. I sit here and write this on December 5th so some of this has just occured and is not technically November, oh well close enough. **BTC** has absolutetly fallen off a cliff with the security concerns around quantum computing and other threats to encryption. In my opinion if these things happend more than just BTC is at risk. With that being said I'm far from ready or confident to load the boat with crypto!
+So I know I called October spooky season but boy was I wrong especially taking the last couple weeks into consideration. I sit here and write this on December 5th so some of this has just occured and is not technically November, oh well close enough. **BTC** has absolutetly fallen off a cliff with the security concerns around quantum computing and other threats to encryption. In my opinion if these things happend more than just **BTC** is at risk. With that being said I'm far from ready or confident to load the boat with crypto!
 
 ## Major Indices VS My RRSP
 
@@ -32,13 +32,15 @@ As mentioned earlier November was bloody red into the end of the month!
 We are back to basics now as I think we have enough cash reserves for now which means we did some normal sized buys!
 
 My automated monthlies executed as normal:
-- RESP small contributions each month to maximize the grant ($500) requiring ($2500) contributions in the year. These are put into XEQT. I actually found out that since our baby was born at the tail end of last year you actually carry that grant money forward!
+- RESP small contributions each month to maximize the grant ($500) requiring ($2500) contributions in the year. These are put into **XEQT**. I actually found out that since our baby was born at the tail end of last year you actually carry that grant money forward!
   - **One big change to the RESP is that I have rotated some XEQT into QQC as tech has shown weakness**
 - Work RRSP for both the match and pre-tax deductions is in an etf portfolio and is the ultimate handsoff account
 
 ### TFSA Buys & Sells
   - **BOUGHT**
-    - **META** just a small amount from other holdings dividends and then at the tail end of the month I sold a bit of **CASH** and rotated it into **META**
+    - **META** just a small amount from other holdings dividends
+  - **SOLD**
+    - **CASH** and rotated it into **META**
       - This puts me close to my final position here.
 
 In terms of my single stocks my perspective is essentially to hold them all into the new year unless say CRM runs up quickly into year end. If that were to happen like say go up 30% I would likely rotate it into tech. Tech would be either index or maybe **AMZN**.
